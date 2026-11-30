@@ -8,10 +8,9 @@ public class ButtonAnim : MonoBehaviour, IPointerEnterHandler, IPointerExitHandl
 {
     [Header("Colors")]
     public Color normalColor = Color.white;
-    public Color hoverColor = Color.black;
-    public Color pressColor = new Color(0.2f, 0.2f, 0.2f);
+    public Color pressColor = new Color(0.2f, 0.2f, 0.2f); // Cor apenas ao clicar
     public Color textNormalColor = Color.white;
-    public Color textHoverColor = Color.white;
+    public Color textPressColor = Color.black; // Cor do texto ao clicar (opcional)
 
     [Header("Scale")]
     public float hoverScale = 1.15f;
@@ -37,6 +36,9 @@ public class ButtonAnim : MonoBehaviour, IPointerEnterHandler, IPointerExitHandl
         rectTransform = GetComponent<RectTransform>();
         originalScale = rectTransform.localScale;
 
+        // Garante que o Pivot está no centro para não bugar a escala
+        rectTransform.pivot = new Vector2(0.5f, 0.5f);
+
         if (image == null)
         {
             image = gameObject.AddComponent<Image>();
@@ -46,29 +48,36 @@ public class ButtonAnim : MonoBehaviour, IPointerEnterHandler, IPointerExitHandl
         Button btn = GetComponent<Button>();
         if (btn != null)
         {
-            btn.transition = Selectable.Transition.ColorTint;
+            // Desativa a transição padrão para o nosso script controlar tudo
+            btn.transition = Selectable.Transition.None;
             btn.targetGraphic = image;
         }
     }
 
     public void OnPointerEnter(PointerEventData eventData)
     {
+        if (isHovering) return;
         isHovering = true;
+
         StopAnimation();
+        // Hover: Apenas aumenta a escala, NÃO muda a cor
         currentAnimation = StartCoroutine(Animate(
             originalScale,
             Vector3.one * hoverScale,
-            normalColor,
-            hoverColor,
-            textNormalColor,
-            textHoverColor
+            image.color, // Mantém a cor atual
+            normalColor, // Mantém a cor normal
+            text != null ? text.color : textNormalColor,
+            textNormalColor
         ));
     }
 
     public void OnPointerExit(PointerEventData eventData)
     {
+        if (!isHovering) return;
         isHovering = false;
+
         StopAnimation();
+        // Saiu do botão: Volta ao tamanho normal e cor normal (caso estivesse pressionado)
         currentAnimation = StartCoroutine(Animate(
             rectTransform.localScale,
             originalScale,
@@ -83,13 +92,15 @@ public class ButtonAnim : MonoBehaviour, IPointerEnterHandler, IPointerExitHandl
     {
         if (!isHovering) return;
         StopAnimation();
+
+        // Pressionado: Muda a cor e diminui a escala
         currentAnimation = StartCoroutine(Animate(
             rectTransform.localScale,
             Vector3.one * pressScale,
             image.color,
-            pressColor,
+            pressColor, // Muda para a cor de clique
             text != null ? text.color : textNormalColor,
-            textHoverColor
+            textPressColor // Muda a cor do texto
         ));
     }
 
@@ -97,17 +108,16 @@ public class ButtonAnim : MonoBehaviour, IPointerEnterHandler, IPointerExitHandl
     {
         StopAnimation();
 
+        // Soltou o botão: Volta para a cor normal, mas mantém a escala de hover se o mouse ainda estiver em cima
         Vector3 targetScale = isHovering ? Vector3.one * hoverScale : originalScale;
-        Color targetColor = isHovering ? hoverColor : normalColor;
-        Color targetTextColor = isHovering ? textHoverColor : textNormalColor;
 
         currentAnimation = StartCoroutine(Animate(
             rectTransform.localScale,
             targetScale,
             image.color,
-            targetColor,
+            normalColor, // Volta para a cor normal
             text != null ? text.color : textNormalColor,
-            targetTextColor
+            textNormalColor // Volta a cor do texto ao normal
         ));
 
         onClick.Invoke();
@@ -123,7 +133,8 @@ public class ButtonAnim : MonoBehaviour, IPointerEnterHandler, IPointerExitHandl
         {
             elapsed += Time.deltaTime;
             float t = elapsed / animationDuration;
-            t = t * t * (3f - 2f * t); 
+            t = t * t * (3f - 2f * t); // Smoothstep
+
             rectTransform.localScale = Vector3.Lerp(startScale, endScale, t);
             image.color = Color.Lerp(startColor, endColor, t);
 
