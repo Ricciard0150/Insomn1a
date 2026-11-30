@@ -168,24 +168,69 @@ public class JumpscareManager : MonoBehaviour
 
     private IEnumerator FadeAndLoadScene()
     {
-        if (fadeController != null) yield return StartCoroutine(fadeController.FadeToBlack(fadeDuration));
-        else yield return new WaitForSeconds(1f);
+        if (fadeController != null)
+            yield return StartCoroutine(fadeController.FadeToBlack(fadeDuration));
+        else
+            yield return new WaitForSeconds(1f);
 
         if (playerMovement != null) playerMovement.SetCanMove(true);
         isRunning = false;
         panelAberto = false;
         punchActivated = false;
 
+        // ✅ CORREÇÃO: Salva a posição ANTES de carregar a cena
         if (SaveSystem.Instance != null)
         {
             string cenaDestino = sceneToLoad.Trim();
+
+            // Força o save com a posição desejada
             SaveSystem.Instance.SaveGame(spawnPositionInNextScene, cenaDestino);
-            Debug.Log($"[Jumpscare] Save forçado → cena='{cenaDestino}'");
+
+            // ✅ NOVO: Força o SaveSystem a gravar em disco imediatamente
+            // (se o seu SaveSystem tiver um método de flush/save imediato, chame aqui)
+            // Exemplo: SaveSystem.Instance.ForceSaveToDisk();
+
+            Debug.Log($"[Jumpscare] Save forçado → cena='{cenaDestino}' pos={spawnPositionInNextScene}");
+        }
+        else
+        {
+            Debug.LogError("[Jumpscare] SaveSystem.Instance é NULL! Não vai salvar a posição.");
         }
 
-        SceneManager.LoadScene(sceneToLoad);
-    }
+        // ✅ NOVO: Espera um frame para garantir que o save foi processado
+        yield return null;
+        yield return null; // Dois frames de segurança
 
+        // ✅ NOVO: Usa LoadSceneAsync para controlar melhor o carregamento
+        AsyncOperation asyncLoad = SceneManager.LoadSceneAsync(sceneToLoad);
+
+        // ✅ NOVO: Enquanto carrega, bloqueia o player
+        if (playerMovement != null) playerMovement.SetCanMove(false);
+
+        while (!asyncLoad.isDone)
+        {
+            yield return null;
+        }
+
+        // ✅ NOVO: Após carregar, força a posição do player novamente
+        // (caso o SaveSystem tenha sobrescrito)
+        yield return new WaitForEndOfFrame();
+
+        if (playerMovement != null)
+        {
+            // Se o SaveSystem já aplicou a posição, isso é redundante mas seguro
+            // Se não, força manualmente
+            GameObject player = playerMovement.gameObject;
+            if (player != null)
+            {
+                player.transform.position = spawnPositionInNextScene;
+                Debug.Log($"[Jumpscare] Player forçado para posição: {spawnPositionInNextScene}");
+            }
+        }
+
+        // ✅ NOVO: Reativa o player após tudo
+        if (playerMovement != null) playerMovement.SetCanMove(true);
+    }
     public void ResetJumpscare()
     {
         isRunning = false;
