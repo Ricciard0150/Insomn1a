@@ -29983,7 +29983,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.46772334, y: 0.23400001}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -288.28, y: -19.00003}
+  m_AnchoredPosition: {x: -288.28, y: -19.000034}
   m_SizeDelta: {x: 2603.92, y: 412.7}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!1 &1957500055
@@ -31920,12 +31920,20 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4359662573186387668, guid: e5bcf04c23319794a9ca0eed5c33624a, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1.2148025
+      objectReference: {fileID: 0}
+    - target: {fileID: 4359662573186387668, guid: e5bcf04c23319794a9ca0eed5c33624a, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.99120533
+      objectReference: {fileID: 0}
+    - target: {fileID: 4359662573186387668, guid: e5bcf04c23319794a9ca0eed5c33624a, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 385.55
+      value: 385.6279
       objectReference: {fileID: 0}
     - target: {fileID: 4359662573186387668, guid: e5bcf04c23319794a9ca0eed5c33624a, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 72.67
+      value: 74.172
       objectReference: {fileID: 0}
     - target: {fileID: 4359662573186387668, guid: e5bcf04c23319794a9ca0eed5c33624a, type: 3}
       propertyPath: m_LocalPosition.z
@@ -31960,6 +31968,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8718059898797607161, guid: e5bcf04c23319794a9ca0eed5c33624a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -7602139660648939398, guid: c706cdde953b99a49bccc5c200f7e709, type: 3}
+    - target: {fileID: 8718059898797607161, guid: e5bcf04c23319794a9ca0eed5c33624a, type: 3}
       propertyPath: m_Color.b
       value: 0
       objectReference: {fileID: 0}
@@ -31972,7 +31984,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
-    m_RemovedGameObjects: []
+    m_RemovedGameObjects:
+    - {fileID: 4685937326957155017, guid: e5bcf04c23319794a9ca0eed5c33624a, type: 3}
+    - {fileID: 951256697323235987, guid: e5bcf04c23319794a9ca0eed5c33624a, type: 3}
+    - {fileID: 9172242922337954314, guid: e5bcf04c23319794a9ca0eed5c33624a, type: 3}
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: e5bcf04c23319794a9ca0eed5c33624a, type: 3}
