@@ -165,7 +165,7 @@ public class LetterPickupPanel : MonoBehaviour
                         Vector2.Lerp(posicoesOriginais[i], targetPos, p);
 
                     float currentRotZ = Mathf.Lerp(0f, targetRot, p);
-                    letterSlots[i].rectTransform.localRotation = Quaternion.Euler(0f, 0f, currentRotZ);
+                    letterSlots[i].rectTransform.localRotation = Quaternion.Euler(172.436f, -0.7999878f, currentRotZ);
                 }
             }
             yield return null;
