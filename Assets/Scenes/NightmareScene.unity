@@ -6558,15 +6558,15 @@ RectTransform:
   m_GameObject: {fileID: 2099073771}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: -5220.193}
-  m_LocalScale: {x: 2033.3, y: 1031.1969, z: 58.002144}
+  m_LocalScale: {x: 29.24, y: 23.8, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1507609571}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 1, y: 1}
+  m_AnchoredPosition: {x: 90, y: -155}
+  m_SizeDelta: {x: -5.16, y: -18.597}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!212 &2099073773
 SpriteRenderer:
@@ -6615,8 +6615,8 @@ SpriteRenderer:
   m_SortingLayerID: -523822365
   m_SortingLayer: 7
   m_SortingOrder: 0
-  m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
-  m_Color: {r: 0, g: 0, b: 0, a: 1}
+  m_Sprite: {fileID: 8204188459420581347, guid: eafd8077f247aa848b4aa0dfbf4ccb23, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -7109,7 +7109,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2426279012160069751, guid: e5bcf04c23319794a9ca0eed5c33624a, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4359662573186387668, guid: e5bcf04c23319794a9ca0eed5c33624a, type: 3}
       propertyPath: m_LocalScale.x
