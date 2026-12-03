@@ -1,0 +1,73 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6940cdda447048efa58605bd546f9920, type: 3}
+  m_Name: meenu
+  m_EditorClassIdentifier: GifForUnity::GifImporter.Gif
+  Frames:
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: 8070f5a628c5ddb40b4c578b45e11d46, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: a9d1f26cc74f31c4bba4489364415aea, type: 3}
+  - DelayInMs: 50
+    Sprite: {fileID: 21300000, guid: c7f2b5203741c894ba2c039f9ccb1ea2, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: 2fb5bd27c70d7544eaeb88d82cce54e1, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: 5e0e1a817a47b4c4ba4a3c047edb3255, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: b798bd9b9a877294aad24e3e95faa462, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: 68c3cf9ea480f014eb2825abaebf0c6d, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: 3b3de2309624abd4e9ff5ec970b730c6, type: 3}
+  - DelayInMs: 50
+    Sprite: {fileID: 21300000, guid: caea76e3e3925fe4b8f0909fa3443204, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: 0b79278308a896d46b2b3b8e6f02b289, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: 0e246aa2051f14e4d8347ccdaa49ab6d, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: 2b4d17eb04af0cc4eb72ea62a5a930d3, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: fae5bf57fef76b14b93e48b73b2b12f8, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: e0bcea74d2804aa4b8db980643f16331, type: 3}
+  - DelayInMs: 50
+    Sprite: {fileID: 21300000, guid: dfe127af8f797fc47abdd781ebbcce29, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: 2fc9c154de9cd954687f46d070858016, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: 929f7d62e35fdd341a462dcdefa5ac53, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: 4731e82ba4fcbbb46b6555b7b3f0f21e, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: 514ef46b02b9b7f42a1ec94fc0d15c3b, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: d8b6261973227234bbffcf08b566952d, type: 3}
+  - DelayInMs: 50
+    Sprite: {fileID: 21300000, guid: 6276724bfd405174bb363c9e5ffb0682, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: fb5af6e36850d8c41aca7c1db51435da, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: 01c0a2fddf3bbef44ad783d3e9651894, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: 49a6582a856f92643a7b7b9843d85bd9, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: 0db32280bbbecf8419f6fc1bd970ef0d, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: 24f9fdce17e211a45bb5f4c4969c1c47, type: 3}
+  - DelayInMs: 50
+    Sprite: {fileID: 21300000, guid: 793f247b3fed6f0468eb234e7040fcfd, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: f87a3cbd1a5aa2340998ad3e0defde01, type: 3}
+  - DelayInMs: 40
+    Sprite: {fileID: 21300000, guid: 37fa809846e8e6246be9d4e2fa210a74, type: 3}
