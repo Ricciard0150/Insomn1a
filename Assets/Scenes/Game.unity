@@ -2025,7 +2025,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -1024, y: 729}
+  m_AnchoredPosition: {x: -1893, y: 729}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &103929470
@@ -3874,6 +3874,7 @@ MonoBehaviour:
   - {fileID: 1114386824}
   - {fileID: 1760181630}
   - {fileID: 1731141132}
+  - {fileID: 1035721323}
   objectsToDeactivate:
   - {fileID: 2106373126}
   - {fileID: 551879089}
@@ -5348,7 +5349,7 @@ MonoBehaviour:
   dialoguePanel: {fileID: 746844588}
   dialogueText: {fileID: 622770720}
   characterNameText: {fileID: 103929470}
-  characterImage: {fileID: 2052173182}
+  characterImage: {fileID: 0}
   playerMovement: {fileID: 5055718417195591049}
   textSpeed: 0.05
 --- !u!114 &298744451
@@ -6239,7 +6240,7 @@ MonoBehaviour:
   dialoguePanel: {fileID: 268655187}
   dialogueText: {fileID: 1947940140}
   characterNameText: {fileID: 103929470}
-  characterImage: {fileID: 2052173182}
+  characterImage: {fileID: 0}
   playerMovement: {fileID: 5055718417195591049}
   textSpeed: 0.05
 --- !u!114 &369525945
@@ -8403,7 +8404,6 @@ GameObject:
   m_Component:
   - component: {fileID: 507442581}
   - component: {fileID: 507442582}
-  - component: {fileID: 507442583}
   m_Layer: 0
   m_Name: PlayerSprite
   m_TagString: Untagged
@@ -8484,28 +8484,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
---- !u!95 &507442583
-Animator:
-  serializedVersion: 7
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 507442580}
-  m_Enabled: 0
-  m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 4102a687391d51245a54429978e135ab, type: 2}
-  m_CullingMode: 0
-  m_UpdateMode: 0
-  m_ApplyRootMotion: 0
-  m_LinearVelocityBlending: 0
-  m_StabilizeFeet: 0
-  m_AnimatePhysics: 0
-  m_WarningMessage: 
-  m_HasTransformHierarchy: 1
-  m_AllowConstantClipSamplingOptimization: 1
-  m_KeepAnimatorStateOnDisable: 0
-  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &513944464
 GameObject:
   m_ObjectHideFlags: 0
@@ -12671,7 +12649,6 @@ RectTransform:
   m_Children:
   - {fileID: 821457407}
   - {fileID: 622770719}
-  - {fileID: 2052173181}
   - {fileID: 1249344808}
   - {fileID: 103929469}
   m_Father: {fileID: 1104689037}
@@ -13150,7 +13127,7 @@ MonoBehaviour:
   playerMovement: {fileID: 5055718417195591049}
   cameraFollow: {fileID: 519420033}
   blurController: {fileID: 0}
-  spawnPosition: {x: 569.38, y: 89.7, z: 0}
+  spawnPosition: {x: 626.18, y: 94.95, z: 0}
   spawnSceneName: Game
   isGameLocked: 0
 --- !u!114 &749839223
@@ -13334,7 +13311,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &765943189
 RectTransform:
   m_ObjectHideFlags: 0
@@ -16036,7 +16013,7 @@ MonoBehaviour:
   dialoguePanel: {fileID: 746844588}
   dialogueText: {fileID: 622770720}
   characterNameText: {fileID: 103929470}
-  characterImage: {fileID: 2052173182}
+  characterImage: {fileID: 0}
   playerMovement: {fileID: 5055718417195591049}
   textSpeed: 0.05
 --- !u!82 &923329092
@@ -17700,7 +17677,7 @@ MonoBehaviour:
   dialoguePanel: {fileID: 746844588}
   dialogueText: {fileID: 622770720}
   characterNameText: {fileID: 103929470}
-  characterImage: {fileID: 2052173182}
+  characterImage: {fileID: 0}
   playerMovement: {fileID: 5055718417195591049}
   textSpeed: 0.05
 --- !u!212 &1005257437
@@ -18174,7 +18151,7 @@ MonoBehaviour:
   dialoguePanel: {fileID: 765943188}
   dialogueText: {fileID: 1770067081}
   characterNameText: {fileID: 103929470}
-  characterImage: {fileID: 2052173182}
+  characterImage: {fileID: 0}
   playerMovement: {fileID: 5055718417195591049}
   textSpeed: 0.05
 --- !u!82 &1030613191
@@ -18438,12 +18415,12 @@ GameObject:
   - component: {fileID: 1035721326}
   - component: {fileID: 1035721325}
   m_Layer: 0
-  m_Name: TriggerDialogue3 (4)
+  m_Name: TRIGGERAGORA
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1035721324
 Transform:
   m_ObjectHideFlags: 0
@@ -19037,7 +19014,7 @@ MonoBehaviour:
   dialoguePanel: {fileID: 746844588}
   dialogueText: {fileID: 622770720}
   characterNameText: {fileID: 103929470}
-  characterImage: {fileID: 2052173182}
+  characterImage: {fileID: 0}
   playerMovement: {fileID: 5055718417195591049}
   textSpeed: 0.05
 --- !u!61 &1068109099
@@ -22013,7 +21990,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 425.06982, y: 656.11}
+  m_AnchoredPosition: {x: -429, y: 656.11}
   m_SizeDelta: {x: -850.14, y: -710.14}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1249344809
@@ -22732,7 +22709,7 @@ MonoBehaviour:
   dialoguePanel: {fileID: 746844588}
   dialogueText: {fileID: 622770720}
   characterNameText: {fileID: 103929470}
-  characterImage: {fileID: 2052173182}
+  characterImage: {fileID: 0}
   playerMovement: {fileID: 5055718417195591049}
   textSpeed: 0.05
 --- !u!82 &1276927455
@@ -23466,7 +23443,7 @@ MonoBehaviour:
   dialoguePanel: {fileID: 746844588}
   dialogueText: {fileID: 622770720}
   characterNameText: {fileID: 103929470}
-  characterImage: {fileID: 2052173182}
+  characterImage: {fileID: 0}
   playerMovement: {fileID: 5055718417195591049}
   textSpeed: 0.05
 --- !u!114 &1288718228
@@ -24969,7 +24946,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_Sprite: {fileID: 7482667652216324306, guid: 311925a002f4447b3a28927169b83ea6, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -25867,7 +25844,7 @@ MonoBehaviour:
   dialoguePanel: {fileID: 746844588}
   dialogueText: {fileID: 622770720}
   characterNameText: {fileID: 103929470}
-  characterImage: {fileID: 2052173182}
+  characterImage: {fileID: 0}
   playerMovement: {fileID: 0}
   textSpeed: 0.05
 --- !u!114 &1457307601
@@ -26635,7 +26612,7 @@ MonoBehaviour:
   dialoguePanel: {fileID: 746844588}
   dialogueText: {fileID: 622770720}
   characterNameText: {fileID: 103929470}
-  characterImage: {fileID: 2052173182}
+  characterImage: {fileID: 0}
   playerMovement: {fileID: 5055718417195591049}
   textSpeed: 0.05
 --- !u!114 &1533526126
@@ -28423,11 +28400,11 @@ MonoBehaviour:
   typingClip: {fileID: 8300000, guid: eae21d9f06cf5404d957c5e53a1b1aff, type: 3}
   typingVolume: 0.5
   victoryLines:
-  - characterSprite: {fileID: -4383708052436167638, guid: 8407b789cefdc7b4395d6cc289bf9ff2, type: 3}
+  - characterSprite: {fileID: 0}
     characterName: Pai
     text: Ugh *resmunga*
   defeatLines:
-  - characterSprite: {fileID: -4383708052436167638, guid: 8407b789cefdc7b4395d6cc289bf9ff2, type: 3}
+  - characterSprite: {fileID: 0}
     characterName: Pai
     text: Fora dessa casa AGORA!
   currentQuestData:
@@ -29990,7 +29967,7 @@ MonoBehaviour:
   dialoguePanel: {fileID: 746844588}
   dialogueText: {fileID: 622770720}
   characterNameText: {fileID: 103929470}
-  characterImage: {fileID: 2052173182}
+  characterImage: {fileID: 0}
   playerMovement: {fileID: 5055718417195591049}
   textSpeed: 0.05
 --- !u!82 &1704621423
@@ -30720,7 +30697,7 @@ MonoBehaviour:
   m_margin: {x: 58.9292, y: 0, z: -499.04718, w: 192.90166}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 1
+  m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &1770067082
@@ -36435,81 +36412,6 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
---- !u!1 &2052173180
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 2052173181}
-  - component: {fileID: 2052173183}
-  - component: {fileID: 2052173182}
-  m_Layer: 5
-  m_Name: ImageCharacter2
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!224 &2052173181
-RectTransform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2052173180}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 746844589}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
-  m_AnchorMin: {x: 0.5, y: 0.5}
-  m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -2463, y: 741.95}
-  m_SizeDelta: {x: 850.09, y: 524.66}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &2052173182
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2052173180}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
-  m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
-  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
-  m_Maskable: 1
-  m_OnCullStateChanged:
-    m_PersistentCalls:
-      m_Calls: []
-  m_Sprite: {fileID: 0}
-  m_Type: 0
-  m_PreserveAspect: 0
-  m_FillCenter: 1
-  m_FillMethod: 4
-  m_FillAmount: 1
-  m_FillClockwise: 1
-  m_FillOrigin: 0
-  m_UseSpriteMesh: 0
-  m_PixelsPerUnitMultiplier: 1
---- !u!222 &2052173183
-CanvasRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2052173180}
-  m_CullTransparentMesh: 1
 --- !u!1 &2056157386
 GameObject:
   m_ObjectHideFlags: 0
@@ -36695,7 +36597,7 @@ MonoBehaviour:
   dialoguePanel: {fileID: 746844588}
   dialogueText: {fileID: 622770720}
   characterNameText: {fileID: 103929470}
-  characterImage: {fileID: 2052173182}
+  characterImage: {fileID: 0}
   playerMovement: {fileID: 5055718417195591049}
   textSpeed: 0.05
 --- !u!114 &2056157393
@@ -40519,7 +40421,7 @@ Transform:
   m_GameObject: {fileID: 1865952460842338405}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 405.1, y: 3.8, z: 0}
+  m_LocalPosition: {x: 629, y: 93.6, z: 0}
   m_LocalScale: {x: 2.5, y: 2.5, z: 3}
   m_ConstrainProportionsScale: 0
   m_Children:

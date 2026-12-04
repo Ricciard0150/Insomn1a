@@ -11,6 +11,7 @@ public class ThoughtsD : MonoBehaviour
 
     void OnTriggerEnter2D(Collider2D collision)
     {
+        print("colidiu");
         if (!collision.TryGetComponent(out IStatusPlayer player)) return;
         if (triggerOnce && triggered) return;
         if (dialogueSystem == null || npcData == null) return;

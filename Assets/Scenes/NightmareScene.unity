@@ -4634,7 +4634,7 @@ MonoBehaviour:
   - Este sou eu??
   - "N\xC3O!"
   fadeController: {fileID: 1195767711}
-  respawnPosition: {x: 0, y: 0, z: 0}
+  respawnPosition: {x: 626.18, y: 94.95, z: 0}
   sceneToLoad: Game
 --- !u!4 &1005912815
 Transform:
